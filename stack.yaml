@@ -1,5 +1,5 @@
 ---
-resolver: nightly-2025-11-01
+resolver: nightly-2026-12-05
 packages:
   - ./lib/core/
   - ./lib/exe/
@@ -22,19 +22,22 @@ ghc-options:
     -Wunused-type-patterns
     -Wno-unticked-promoted-constructors
 extra-deps:
-  - env-guard-0.2@sha256:4251503bde7549e267bd307f4b293c8c0ac48c6585968108e3e3fc5a3cfbb179,1312
-  - gitrev-typed-0.1@sha256:905b696dec9c52486290cfef2d3156420de83f5b21bfb0821a37822f40ee1568,3783
-  - optparse-applicative-0.19.0.0@sha256:0b47b3ff7eb4a855b5f7d401690365fc62a32057374927ce0d478b620996222d,5813
+  - env-guard-0.2.1@sha256:3b9969d5e42c6927eda084fd4d84e493d7080595fe18e5416ab81656c9d42d60,1193
+  - gitrev-typed-0.1@sha256:2b3ab33d4e3b787f700d849112536c9c340b7496aff86e1d49f9cf416414dff4,3940
+  - hedgehog-1.5@sha256:c904dc9d8ae7b47a58771a0fbfb7a77882059a2b77c9c0c722dc16de504d0bd4,4817
+  - lifted-async-0.10.2.7@sha256:848cc230afdd5657eafb97f950e58d0a8fcb5e65c801618c32f8c726ad8f9e69,2857
+  - optparse-applicative-0.19.0.0@sha256:4c1dcbdbf2498f7cdd88826e876403db7f8d81931962060ec4c3a57a186c6cc3,5982
+  - toml-reader-0.2.2.0@sha256:8125042968480ea6da2a470289630e9b8edb4e504f969e6c75261f0cad0f5e8c,3400
   - git: https://github.com/tbidne/algebra-simple.git
-    commit: 37ec7127fbd0f591d4539e4bf72a0badd7569181
+    commit: 3f797d07e724f9e1f56a8149291ec19355a29408
   - git: https://github.com/tbidne/bounds.git
-    commit: b7ca541cfdd8564bcebe5d38456fe7abf77885b8
+    commit: b8452a778cc438cc1de8e07a564e29cacaa333bd
   - git: https://github.com/tbidne/exception-utils.git
-    commit: 61a9e06a26adcca70d565105a1508a16022435a2
+    commit: 1951ca0dc52d8cd2105ed36a427995cfe3243a7c
   - git: https://github.com/tbidne/fs-utils.git
-    commit: 26136275027fd827574c5004ebd11b659d7abdab
+    commit: 1d5e8a0686f800cd3e027c8892f3f7c8218d72b8
   - git: https://github.com/tbidne/monad-effects.git
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     subdirs:
       - lib/effects-env
       - lib/effects-fs
@@ -43,5 +46,4 @@ extra-deps:
       - lib/effects-terminal
       - lib/effects-time
   - git: https://github.com/tbidne/smart-math.git
-    commit: 4e10a4134f825ba825113955bb97be7f7e28ad6e
-allow-newer: true
+    commit: bc210384efc6d3c040b011c5b58b941285c6c607

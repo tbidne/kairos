@@ -4,14 +4,9 @@ version:            0.1.1
 license:            MIT
 license-file:       LICENSE
 tested-with:
-  GHC ==9.2.8
-   || ==9.4.8
-   || ==9.6.7
-   || ==9.8.4
-   || ==9.10.2
-   || ==9.12.2
+  GHC ==9.2 || ==9.4 || ==9.6 || ==9.8 || ==9.10 || ==9.12 || ==9.14
 
-copyright:          2022-2025 Thomas Bidne
+copyright:          2022-2027 Thomas Bidne
 author:             Thomas Bidne
 maintainer:         tbidne@protonmail.com
 homepage:           https://github.com/tbidne/kairos/
@@ -81,8 +76,8 @@ library kairos-runner
     Kairos.Runner.Toml
 
   build-depends:
-    , base                  >=4.14.0.0  && <4.22
-    , containers            >=0.6.3.1   && <0.9
+    , base                  >=4.14.0.0 && <4.23
+    , containers            >=0.6.3.1  && <0.9
     , effects-fs            ^>=0.1
     , effects-optparse      ^>=0.1
     , effects-terminal      ^>=0.1
@@ -92,12 +87,12 @@ library kairos-runner
     , gitrev-typed          ^>=0.1
     , kairos-core           ^>=0.1
     , optics-core           ^>=0.4
-    , optparse-applicative  ^>=0.19.0.0
+    , optparse-applicative  >=0.19.0.0 && <0.20
     , os-string             ^>=2.0.0
-    , template-haskell      >=2.17.0.0  && <2.24
-    , text                  >=1.2.3.2   && <2.2
-    , time                  >=1.9.3     && <1.16
-    , toml-reader           >=0.2.0.0   && <0.4
+    , template-haskell      >=2.17.0.0 && <2.25
+    , text                  >=1.2.3.2  && <2.2
+    , time                  >=1.9.3    && <1.17
+    , toml-reader           >=0.2.0.0  && <0.4
 
   hs-source-dirs:  runner
 

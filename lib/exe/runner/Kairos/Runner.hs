@@ -201,10 +201,8 @@ handlePrintAliases xdgStateKairos args = do
       let shouldColor = case args.color of
             -- CLI args takes priority
             Just c -> c
-            Nothing -> case toml.color of
-              -- Default to True
-              Nothing -> True
-              Just c -> c
+            -- Default to True
+            Nothing -> fromMaybe True toml.color
           emptyMsg =
             "No aliases found in toml: " <> T.pack (decodeLenient path)
       case toml.aliases of
@@ -295,9 +293,11 @@ handleMain xdgStateKairos args = do
       srcTZ <- parseTZ aliases args.srcTZ
 
       let formats :: NonEmpty TimeFormat.TimeFormat
-          formats = case args.formatIn of
-            Nothing -> TimeFormat.defaultTimeFormats
-            Just fmt -> NE.singleton fmt
+          formats =
+            maybe
+              TimeFormat.defaultTimeFormats
+              NE.singleton
+              args.formatIn
 
       pure $
         Just $

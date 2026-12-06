@@ -5,162 +5,183 @@
 
 packages:
 - completed:
-    hackage: env-guard-0.2@sha256:4251503bde7549e267bd307f4b293c8c0ac48c6585968108e3e3fc5a3cfbb179,1312
+    hackage: env-guard-0.2.1@sha256:3b9969d5e42c6927eda084fd4d84e493d7080595fe18e5416ab81656c9d42d60,1193
     pantry-tree:
-      sha256: 8775e6e349155fefc70b1d81394657dd1f2b85865125f7cf8d235c93dd8add89
-      size: 419
+      sha256: 9a4b3c9aec9a7cfd4f2f6e26f71040e724ff13cc260ed85d22a46f39bda861f0
+      size: 360
   original:
-    hackage: env-guard-0.2@sha256:4251503bde7549e267bd307f4b293c8c0ac48c6585968108e3e3fc5a3cfbb179,1312
+    hackage: env-guard-0.2.1@sha256:3b9969d5e42c6927eda084fd4d84e493d7080595fe18e5416ab81656c9d42d60,1193
 - completed:
-    hackage: gitrev-typed-0.1@sha256:905b696dec9c52486290cfef2d3156420de83f5b21bfb0821a37822f40ee1568,3783
+    hackage: gitrev-typed-0.1@sha256:2b3ab33d4e3b787f700d849112536c9c340b7496aff86e1d49f9cf416414dff4,3940
     pantry-tree:
-      sha256: d9aa23d85f9b5230458e035e52d1dbc676f762468c4a38e7be93dcac18b4029e
+      sha256: cf1c3da7475216b16e818dd8c471a7d8175d2cc2a9fe7c09f25b4026fe6b7a75
       size: 1663
   original:
-    hackage: gitrev-typed-0.1@sha256:905b696dec9c52486290cfef2d3156420de83f5b21bfb0821a37822f40ee1568,3783
+    hackage: gitrev-typed-0.1@sha256:2b3ab33d4e3b787f700d849112536c9c340b7496aff86e1d49f9cf416414dff4,3940
 - completed:
-    hackage: optparse-applicative-0.19.0.0@sha256:0b47b3ff7eb4a855b5f7d401690365fc62a32057374927ce0d478b620996222d,5813
+    hackage: hedgehog-1.5@sha256:c904dc9d8ae7b47a58771a0fbfb7a77882059a2b77c9c0c722dc16de504d0bd4,4817
     pantry-tree:
-      sha256: 91733e6f053044a8b0dad22808cffb83f745299293312659c95a38edc79aadeb
+      sha256: 3298d4289733f2d9ae179f3c71f7b6ff0648c30f4f5195c3d5e28bc8f7fe99f2
+      size: 2713
+  original:
+    hackage: hedgehog-1.5@sha256:c904dc9d8ae7b47a58771a0fbfb7a77882059a2b77c9c0c722dc16de504d0bd4,4817
+- completed:
+    hackage: lifted-async-0.10.2.7@sha256:848cc230afdd5657eafb97f950e58d0a8fcb5e65c801618c32f8c726ad8f9e69,2857
+    pantry-tree:
+      sha256: f93a6edc47c7da9bfb602868266353a0aa1a88dcc5a7b8c1c8d134fa13ff5c62
+      size: 872
+  original:
+    hackage: lifted-async-0.10.2.7@sha256:848cc230afdd5657eafb97f950e58d0a8fcb5e65c801618c32f8c726ad8f9e69,2857
+- completed:
+    hackage: optparse-applicative-0.19.0.0@sha256:4c1dcbdbf2498f7cdd88826e876403db7f8d81931962060ec4c3a57a186c6cc3,5982
+    pantry-tree:
+      sha256: 5533d2f9b0bbd1a6fc04fb805d27d0d8d809b588811844c1eaf087f4ef98a0ee
       size: 4091
   original:
-    hackage: optparse-applicative-0.19.0.0@sha256:0b47b3ff7eb4a855b5f7d401690365fc62a32057374927ce0d478b620996222d,5813
+    hackage: optparse-applicative-0.19.0.0@sha256:4c1dcbdbf2498f7cdd88826e876403db7f8d81931962060ec4c3a57a186c6cc3,5982
 - completed:
-    commit: 37ec7127fbd0f591d4539e4bf72a0badd7569181
+    hackage: toml-reader-0.2.2.0@sha256:8125042968480ea6da2a470289630e9b8edb4e504f969e6c75261f0cad0f5e8c,3400
+    pantry-tree:
+      sha256: 7cf140d20ca6a5e0ba354aecdd69696787584baf1ac6a0253b1e5abf3abf1d1a
+      size: 2481
+  original:
+    hackage: toml-reader-0.2.2.0@sha256:8125042968480ea6da2a470289630e9b8edb4e504f969e6c75261f0cad0f5e8c,3400
+- completed:
+    commit: 3f797d07e724f9e1f56a8149291ec19355a29408
     git: https://github.com/tbidne/algebra-simple.git
     name: algebra-simple
     pantry-tree:
-      sha256: 879b4397add8d76e697f03f4ab986d3125a72b773df88508a360db140adb459a
-      size: 3909
+      sha256: 0764ec9c96a7d2ffac9ad3b01e36e7a8a40e301097f43068b7c835f89e2a7888
+      size: 4959
     version: '0.1'
   original:
-    commit: 37ec7127fbd0f591d4539e4bf72a0badd7569181
+    commit: 3f797d07e724f9e1f56a8149291ec19355a29408
     git: https://github.com/tbidne/algebra-simple.git
 - completed:
-    commit: b7ca541cfdd8564bcebe5d38456fe7abf77885b8
+    commit: b8452a778cc438cc1de8e07a564e29cacaa333bd
     git: https://github.com/tbidne/bounds.git
     name: bounds
     pantry-tree:
-      sha256: 809a408e9b84404268e9da1a5ea8a100f683fe17ba96185ee51b01ae570c1227
+      sha256: d5096b2229934a584fd33c6c3b29eda47f91d9a2572c56a92022e0abd3117c49
       size: 833
     version: '0.1'
   original:
-    commit: b7ca541cfdd8564bcebe5d38456fe7abf77885b8
+    commit: b8452a778cc438cc1de8e07a564e29cacaa333bd
     git: https://github.com/tbidne/bounds.git
 - completed:
-    commit: 61a9e06a26adcca70d565105a1508a16022435a2
+    commit: 1951ca0dc52d8cd2105ed36a427995cfe3243a7c
     git: https://github.com/tbidne/exception-utils.git
     name: exception-utils
     pantry-tree:
-      sha256: cce91e13bdcc949c46876cd1cd88d7493a1a6bac1228a7bea753b050f52feb43
+      sha256: 75ed739719193bc936c553eb58f55b8c26dfaf07d26056552901c32c1be08f3d
       size: 1032
     version: '0.1'
   original:
-    commit: 61a9e06a26adcca70d565105a1508a16022435a2
+    commit: 1951ca0dc52d8cd2105ed36a427995cfe3243a7c
     git: https://github.com/tbidne/exception-utils.git
 - completed:
-    commit: 26136275027fd827574c5004ebd11b659d7abdab
+    commit: 1d5e8a0686f800cd3e027c8892f3f7c8218d72b8
     git: https://github.com/tbidne/fs-utils.git
     name: fs-utils
     pantry-tree:
-      sha256: 493e755e1e9ffea4e744b647d1f003809f9d123171ef0583507c99a56b4861d1
+      sha256: 6fb144a503d9ebf5af597e853ed51353602fb3cce8010cf8e84c7359d37946c5
       size: 1316
     version: '0.1'
   original:
-    commit: 26136275027fd827574c5004ebd11b659d7abdab
+    commit: 1d5e8a0686f800cd3e027c8892f3f7c8218d72b8
     git: https://github.com/tbidne/fs-utils.git
 - completed:
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     git: https://github.com/tbidne/monad-effects.git
     name: effects-env
     pantry-tree:
-      sha256: 30e214e6e14e490e8486c7a2b73ff564435de5f904356e5b7bf63e068376f939
+      sha256: 2e0ed12ce352163f0518fc0b25a9f50f802cbec202e8af1f19037c276a31b8a6
       size: 234
     subdir: lib/effects-env
     version: '0.1'
   original:
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     git: https://github.com/tbidne/monad-effects.git
     subdir: lib/effects-env
 - completed:
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     git: https://github.com/tbidne/monad-effects.git
     name: effects-fs
     pantry-tree:
-      sha256: aec8f1288a6608975db69d2e2cdb2b0bce6fa3a5b8d9abd14ada08827909b934
-      size: 1023
+      sha256: db76c5319c6d813bd33c9891871be32eeb6e165c977c2b4f6a001aaf755318d9
+      size: 1255
     subdir: lib/effects-fs
     version: '0.1'
   original:
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     git: https://github.com/tbidne/monad-effects.git
     subdir: lib/effects-fs
 - completed:
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     git: https://github.com/tbidne/monad-effects.git
     name: effects-ioref
     pantry-tree:
-      sha256: 50d89b4663ee6a25cec6a5aef0d3bc95657e1bbab66107bbeae5fb541ebd1d73
+      sha256: c01d0daa544c613caa762160be405de1c6e3df2b04b1dee4f77c5d8302df1ee8
       size: 223
     subdir: lib/effects-ioref
     version: '0.1'
   original:
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     git: https://github.com/tbidne/monad-effects.git
     subdir: lib/effects-ioref
 - completed:
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     git: https://github.com/tbidne/monad-effects.git
     name: effects-optparse
     pantry-tree:
-      sha256: 34b458bd59376691e71667941cb5707bb8999d9882417abbbef5b77ae8cdea0d
+      sha256: 77f6c6646c113c2e4f16fd990d686e02626a3ec72f56948a581632423be7ad26
       size: 304
     subdir: lib/effects-optparse
     version: '0.1'
   original:
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     git: https://github.com/tbidne/monad-effects.git
     subdir: lib/effects-optparse
 - completed:
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     git: https://github.com/tbidne/monad-effects.git
     name: effects-terminal
     pantry-tree:
-      sha256: 8d28fdcf3882f844d117a5a9c951cc65126a9fd1de61dd686ed87611e394aeac
+      sha256: 97a4de1ec4e375c0cb3a370d16f0b10c37e31f213ab824722c2e321f97f710d8
       size: 237
     subdir: lib/effects-terminal
     version: '0.1'
   original:
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     git: https://github.com/tbidne/monad-effects.git
     subdir: lib/effects-terminal
 - completed:
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     git: https://github.com/tbidne/monad-effects.git
     name: effects-time
     pantry-tree:
-      sha256: 525c9edac00de6ca1af6d071bb70b9b4157192c8bc0963f79d5c8837a1a6b0ba
+      sha256: 194c5c232c74519c24a4357d06ff142687782ba661eeb64c472188a4554c8985
       size: 282
     subdir: lib/effects-time
     version: '0.1'
   original:
-    commit: bc18a934ac4a665024e0f47fcbf10c841fecbb13
+    commit: 440ed4caab35eb0522444bbdf67ff24ce482a533
     git: https://github.com/tbidne/monad-effects.git
     subdir: lib/effects-time
 - completed:
-    commit: 4e10a4134f825ba825113955bb97be7f7e28ad6e
+    commit: bc210384efc6d3c040b011c5b58b941285c6c607
     git: https://github.com/tbidne/smart-math.git
     name: smart-math
     pantry-tree:
-      sha256: 1888908c5a0bea7f509727f184ca55ef52ac63850cec0feb9616e15fa0bf88f8
-      size: 4884
+      sha256: 07fcd134cbb682d802339ba83d99d0a4212c921b1dca6236ae8f96153e728f87
+      size: 5027
     version: '0.1'
   original:
-    commit: 4e10a4134f825ba825113955bb97be7f7e28ad6e
+    commit: bc210384efc6d3c040b011c5b58b941285c6c607
     git: https://github.com/tbidne/smart-math.git
 snapshots:
 - completed:
-    sha256: 00ba22708cdb7615bf811b01e43eb82aae8a615d3bf5b2b0056ffbbecabe6506
-    size: 705114
-    url: https://raw.githubusercontent.com/commercialhaskell/stackage-snapshots/master/nightly/2025/11/1.yaml
-  original: nightly-2025-11-01
+    sha256: 3a3a671fe43a8a275a0ee772c148dfbced118ecfd240f4e84b752595e5656adf
+    size: 783764
+    url: https://raw.githubusercontent.com/commercialhaskell/stackage-snapshots/master/nightly/2026/12/5.yaml
+  original: nightly-2026-12-05

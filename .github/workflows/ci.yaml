@@ -13,9 +13,9 @@ on:
   workflow_dispatch:
 
 env:
-  CABAL_VERS: "3.12"
-  GHC_VERS: "9.12.2"
-  CABAL_PROJ: "cabal.ghc9122.project"
+  CABAL_VERS: "3.18.2.0"
+  GHC_VERS: "9.12.4"
+  CABAL_PROJ: "cabal.ghc9124.project"
   KAIROS_VERS: "0.1.1"
 
 jobs:
@@ -24,25 +24,30 @@ jobs:
       fail-fast: false
       matrix:
         ghc:
-          - vers: "9.2.8"
+          - vers: "9.2"
             proj-file: ""
-          - vers: "9.4.8"
+          - vers: "9.4"
             proj-file: ""
-          - vers: "9.6.7"
+          - vers: "9.6"
             proj-file: ""
-          - vers: "9.8.4"
+          - vers: "9.8"
             proj-file: ""
-          - vers: "9.10.2"
+          - vers: "9.10"
             proj-file: ""
-          - vers: "9.12.2"
-            proj-file: "--project-file cabal.ghc9122.project"
+          - vers: "9.12"
+            proj-file: "--project-file cabal.ghc9124.project"
+          - vers: "9.14"
+            proj-file: ""
         os:
           - "macos-latest"
           - "ubuntu-latest"
           - "windows-latest"
+        exclude:
+          - {ghc: {vers: "9.2"}, os: "ubuntu-latest"}
+          - {ghc: {vers: "9.4"}, os: "ubuntu-latest"}
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: haskell-actions/setup@v2
         with:
@@ -71,7 +76,7 @@ jobs:
           - "ubuntu-latest"
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: haskell-actions/setup@v2
         with:
@@ -92,10 +97,10 @@ jobs:
           - "ubuntu-latest"
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Setup nix
-        uses: cachix/install-nix-action@v30
+        uses: cachix/install-nix-action@v32
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
           nix_path: nixpkgs=channel:nixos-unstable
@@ -105,10 +110,10 @@ jobs:
   lint:
     runs-on: "ubuntu-latest"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Setup nix
-        uses: cachix/install-nix-action@v30
+        uses: cachix/install-nix-action@v32
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
           nix_path: nixpkgs=channel:nixos-unstable}}
@@ -118,6 +123,9 @@ jobs:
           nix run .#format
           git diff --exit-code --color=always
 
+      - name: Lint
+        run: nix run .#lint
+
   release:
     needs: [cabal, stack, nix, lint]
     if: github.ref == 'refs/heads/release'
@@ -125,18 +133,13 @@ jobs:
       fail-fast: false
       matrix:
         platform:
-          - name: "macos-13"
-            os: "macos-13"
+          - name: "macos-26"
+            os: "macos-26"
             script: ".github/scripts/release_osx.sh"
             script_args: ""
 
-          - name: "macos-14"
-            os: "macos-14"
-            script: ".github/scripts/release_osx.sh"
-            script_args: ""
-
-          - name: "macos-15"
-            os: "macos-15"
+          - name: "macos-26-intel"
+            os: "macos-26-intel"
             script: ".github/scripts/release_osx.sh"
             script_args: ""
 
@@ -155,14 +158,9 @@ jobs:
             script: ".github/scripts/release_windows.sh"
             script_args: "2025"
 
-          - name: "windows-2019"
-            os: "windows-2019"
-            script: ".github/scripts/release_windows.sh"
-            script_args: "2019"
-
     runs-on: ${{ matrix.platform.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Verify env vars
         run: .github/scripts/verify_env.sh
